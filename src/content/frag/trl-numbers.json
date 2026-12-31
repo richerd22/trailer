@@ -222,5 +222,29 @@
   "figure": "Nearly 1,000",
   "detail": "",
   "source_url": "https://news.westernu.ca/2021/01/spoiler-alerts-boost-movie-success/"
+ },
+ {
+  "name": "Television spots for Jaws",
+  "year": "1975",
+  "kind": "Money",
+  "figure": "$700,000",
+  "detail": "Of $1.8 million spent on promotion.",
+  "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
+ },
+ {
+  "name": "Golden Trailer Awards categories",
+  "year": "2026",
+  "kind": "People",
+  "figure": "119",
+  "detail": "Nineteen of them presented on stage.",
+  "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2026-golden-trailer-awards-winners-list-1236608412/"
+ },
+ {
+  "name": "Categories at the first awards",
+  "year": "1999",
+  "kind": "People",
+  "figure": "19",
+  "detail": "",
+  "source_url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
  }
 ]

@@ -56,6 +56,14 @@
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
  },
  {
+  "name": "Television spots for Jaws",
+  "year": "1975",
+  "kind": "Money",
+  "figure": "$700,000",
+  "detail": "Of $1.8 million spent on promotion.",
+  "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
+ },
+ {
   "name": "Trailer for California Suite",
   "year": "1979",
   "kind": "Money",
@@ -94,6 +102,14 @@
   "figure": "35 million",
   "detail": "One fan history's figure.",
   "source_url": "https://www.fanthatracks.com/news/the-phantom-menace-first-trailer-it-was-twenty-years-ago-today/"
+ },
+ {
+  "name": "Categories at the first awards",
+  "year": "1999",
+  "kind": "People",
+  "figure": "19",
+  "detail": "",
+  "source_url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
  },
  {
   "name": "Top pay for a long music cue",
@@ -222,5 +238,13 @@
   "figure": "563 million",
   "detail": "",
   "source_url": "https://www.khaleejtimes.com/entertainment/avengers-doomsday-most-viewed-movie-trailers-all-time"
+ },
+ {
+  "name": "Golden Trailer Awards categories",
+  "year": "2026",
+  "kind": "People",
+  "figure": "119",
+  "detail": "Nineteen of them presented on stage.",
+  "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2026-golden-trailer-awards-winners-list-1236608412/"
  }
 ]

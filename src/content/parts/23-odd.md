@@ -14,10 +14,6 @@ Yes. In 2007 the double feature *Grindhouse* came with fake trailers, made as jo
 
 It's the only time the business has worked in the right order. They tried the advertisement first and then made the thing.
 
-### Are there awards for trailers?
-
-The Golden Trailer Awards, held since 1999. The categories are more honest than most. They have included Trashiest, and the Golden Fleece, for a trailer that makes a not very good film look like a very good one.
-
 ### Which trailer has nothing from the film in it?
 
 *Psycho's* [guided tour](/auteurs/#what-happens-in-the-psycho-trailer) is the famous one. Comedies do it regularly: the cast plays a scene that was only ever written to sell the film. It's the one kind that can't spoil anything.

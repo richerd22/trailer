@@ -6,7 +6,15 @@
 
 For the same reason films do, with a catch. A film trailer is made of the film. A game trailer may be made of something else entirely: a short animated movie in the same world, with nothing in it that you can control. That's why so many carry a line saying whether you're looking at real gameplay.
 
-The editors have their own problem, too. A film comes to them already shot. For a game, somebody has to go in and play it beautifully.
+### Why do game trailers say "not actual gameplay"?
+
+People point to one trailer. At the E3 trade show in 2005, Sony showed *Killzone 2* running on a console that wasn't out yet, and it looked impossible. It was. The footage had been made in advance, as a target to aim at.[^trl-kine][^trl-dynasage]
+
+The game came out four years later and was well liked. The trailer has never been forgiven. One scholar of game advertising traces the small print to that row.[^trl-kine] When *Aliens: Colonial Marines* arrived looking worse than its previews, in 2013, its publisher went back and added disclaimers to the trailers.[^trl-techradar]
+
+### Is a game trailer harder to make?
+
+In one way. A film comes to them already shot. For a game, somebody has to go in and play it beautifully.
 
 ### Do TV shows have trailers?
 

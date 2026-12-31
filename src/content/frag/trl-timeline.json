@@ -84,11 +84,25 @@
   "source_url": "https://variety.com/2004/film/markets-festivals/trailer-pioneer-kuehn-dies-1117899327/"
  },
  {
+  "date": "1972-08-30",
+  "label": "Only a movie",
+  "detail": "The Last House on the Left tells you how not to faint.",
+  "era": "Trailer houses",
+  "source_url": "https://www.fangoria.com/how-much-shock-can-you-stand-top-horror-taglines-across-the-decades/"
+ },
+ {
   "date": "1975",
   "label": "Jaws",
   "detail": "Three minutes and 21 seconds.",
   "era": "Trailer houses",
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
+ },
+ {
+  "date": "1975-06-18",
+  "label": "Three nights",
+  "detail": "Jaws takes the trailer to national television.",
+  "era": "Trailer houses",
+  "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
  },
  {
   "date": "1993",
@@ -112,11 +126,25 @@
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
  },
  {
+  "date": "1999-09-21",
+  "label": "Golden Trailers",
+  "detail": "The first awards, in New York.",
+  "era": "Online",
+  "source_url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
+ },
+ {
   "date": "2005",
   "label": "The Shining",
   "detail": "Recut as a comedy.",
   "era": "Online",
   "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
+ },
+ {
+  "date": "2005-05",
+  "label": "Killzone 2",
+  "detail": "A game trailer that wasn't the game.",
+  "era": "Online",
+  "source_url": "https://www.kinephanos.ca/2017/exploring-the-myth-of-the-representative-video-game-trailer/"
  },
  {
   "date": "2008-09-01",

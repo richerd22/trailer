@@ -88,12 +88,28 @@
   "source_url": "https://www.cbsnews.com/news/almanac-don-lafontaine-the-voice-of-movie-trailers/"
  },
  {
+  "name": "The Last House on the Left",
+  "year": "1972",
+  "kind": "Dare",
+  "place": "United States",
+  "detail": "\"It's only a movie,\" repeated.",
+  "source_url": "https://www.fangoria.com/how-much-shock-can-you-stand-top-horror-taglines-across-the-decades/"
+ },
+ {
   "name": "Jaws",
   "year": "1975",
   "kind": "Length",
   "place": "United States",
   "detail": "Three minutes and 21 seconds.",
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
+ },
+ {
+  "name": "Jaws, on television",
+  "year": "1975",
+  "kind": "Television",
+  "place": "United States",
+  "detail": "About two dozen 30-second spots a night for three nights.",
+  "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
  },
  {
   "name": "California Suite",
@@ -134,6 +150,14 @@
   "place": "United States",
   "detail": "Out before any of the film had been shot.",
   "source_url": "https://en.wikipedia.org/wiki/Teaser_trailer"
+ },
+ {
+  "name": "Killzone 2",
+  "year": "2005",
+  "kind": "Game",
+  "place": "Los Angeles",
+  "detail": "Looked impossible, and was.",
+  "source_url": "https://www.kinephanos.ca/2017/exploring-the-myth-of-the-representative-video-game-trailer/"
  },
  {
   "name": "Inception",
@@ -198,5 +222,13 @@
   "place": "United States",
   "detail": "563 million views in a day.",
   "source_url": "https://www.khaleejtimes.com/entertainment/avengers-doomsday-most-viewed-movie-trailers-all-time"
+ },
+ {
+  "name": "Project Hail Mary",
+  "year": "2026",
+  "kind": "Award",
+  "place": "United States",
+  "detail": "Best in Show at the Golden Trailer Awards.",
+  "source_url": "https://deadline.com/2026/05/golden-trailer-awards-2026-winners-list-1236929662/"
  }
 ]

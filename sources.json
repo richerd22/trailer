@@ -103,320 +103,404 @@
  },
  {
   "n": 18,
+  "key": "trl-jawsfan",
+  "title": "Ultimate Pop Culture Wiki: Jaws (film)",
+  "url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
+ },
+ {
+  "n": 19,
+  "key": "trl-abc",
+  "title": "ABC News: Five ways Jaws changed movies forever (2015)",
+  "url": "https://abcnews.go.com/Entertainment/ways-jaws-changed-movies-forever/story?id=31366659"
+ },
+ {
+  "n": 20,
+  "key": "trl-cnn",
+  "title": "CNN: How Jaws forever changed the film industry (2019)",
+  "url": "https://www.cnn.com/2019/07/28/entertainment/jaws-shark-week-summer-blockbuster-trnd/index.html"
+ },
+ {
+  "n": 21,
+  "key": "trl-shu",
+  "title": "Sheffield Hallam University: Not the first, myths of Jaws (PDF)",
+  "url": "https://shura.shu.ac.uk/28443/1/Not%20the%20First%20-%20Myths%20of%20Jaws%20(final).pdf"
+ },
+ {
+  "n": 22,
+  "key": "trl-fango",
+  "title": "Fangoria: Top horror taglines across the decades (2024)",
+  "url": "https://www.fangoria.com/how-much-shock-can-you-stand-top-horror-taglines-across-the-decades/"
+ },
+ {
+  "n": 23,
+  "key": "trl-prevues",
+  "title": "Morbidly Beautiful: Mad Ron's Prevues from Hell",
+  "url": "https://morbidlybeautiful.com/prevuesfromhell/"
+ },
+ {
+  "n": 24,
   "key": "trl-teaser",
   "title": "Wikipedia: Teaser trailer",
   "url": "https://en.wikipedia.org/wiki/Teaser_trailer"
  },
  {
-  "n": 19,
+  "n": 25,
   "key": "trl-cbsdon",
   "title": "CBS News: Don LaFontaine, the voice of movie trailers (2018)",
   "url": "https://www.cbsnews.com/news/almanac-don-lafontaine-the-voice-of-movie-trailers/"
  },
  {
-  "n": 20,
+  "n": 26,
   "key": "trl-wdon",
   "title": "Wikipedia: Don LaFontaine",
   "url": "https://en.wikipedia.org/wiki/Don_LaFontaine"
  },
  {
-  "n": 21,
+  "n": 27,
   "key": "trl-thrdon",
   "title": "The Hollywood Reporter: Don LaFontaine, who voiced trailers, dies (2008)",
   "url": "https://www.hollywoodreporter.com/business/business-news/don-lafontaine-who-voiced-trailers-118415/"
  },
  {
-  "n": 22,
+  "n": 28,
   "key": "trl-npr",
   "title": "NPR: Don LaFontaine, voice of movie trailers, dies (2008)",
   "url": "https://www.npr.org/2008/09/02/94203826/don-lafontaine-voice-of-movie-trailers-dies"
  },
  {
-  "n": 23,
+  "n": 29,
   "key": "trl-drone",
   "title": "Drone Music: Braaam",
   "url": "https://dronemusic.it/glossary/braaam/"
  },
  {
-  "n": 24,
+  "n": 30,
   "key": "trl-pryn",
   "title": "Richard Pryn: Braaams",
   "url": "https://richardpryn.com/braaams/"
  },
  {
-  "n": 25,
+  "n": 31,
   "key": "trl-collider",
   "title": "Collider: The history behind Inception's trailer cue (2023)",
   "url": "https://collider.com/inception-trailer-musical-cue/"
  },
  {
-  "n": 26,
+  "n": 32,
   "key": "trl-wbraam",
   "title": "Wikipedia: BRAAAM",
   "url": "https://en.wikipedia.org/wiki/BRAAAM"
  },
  {
-  "n": 27,
+  "n": 33,
   "key": "trl-hemsey",
   "title": "Wikipedia: Zack Hemsey",
   "url": "https://en.wikipedia.org/wiki/Zack_Hemsey"
  },
  {
-  "n": 28,
+  "n": 34,
   "key": "trl-epic",
   "title": "Epic Stock Media: A brief history of braaam (2022)",
   "url": "https://epicstockmedia.com/a-brief-history-of-braaam/"
  },
  {
-  "n": 29,
+  "n": 35,
   "key": "trl-tumblr",
   "title": "Soundtrack Specialist: Hans Zimmer and Inception (2014)",
   "url": "https://soundtrackspecialist.tumblr.com/"
  },
  {
-  "n": 30,
+  "n": 36,
   "key": "trl-cblend",
   "title": "CinemaBlend: Inception behind the scenes",
   "url": "https://cinemablend.com/news/2548449/inception-behind-the-scenes-facts-you-might-not-know?pv=related_list"
  },
  {
-  "n": 31,
+  "n": 37,
   "key": "trl-wmusic",
   "title": "Wikipedia: Trailer music",
   "url": "https://en.wikipedia.org/wiki/Trailer_music"
  },
  {
-  "n": 32,
+  "n": 38,
   "key": "trl-dfi",
   "title": "DFI Rentals: How movie trailers are made (2026)",
   "url": "https://www.dfirentals.com/news/how-are-movie-trailers-made"
  },
  {
-  "n": 33,
+  "n": 39,
   "key": "trl-sos",
   "title": "Sound on Sound: All about library music, part 6",
   "url": "https://www.soundonsound.com/music-business/all-about-library-music-part-6"
  },
  {
-  "n": 34,
+  "n": 40,
   "key": "trl-tunefind",
   "title": "Tunefind: The musical magic of trailerization (2023)",
   "url": "https://www.tunefind.com/blog/2023/01/the-musical-magic-of-trailerization-part-one/"
  },
  {
-  "n": 35,
+  "n": 41,
   "key": "trl-20k",
   "title": "Twenty Thousand Hertz: Why all modern trailers sound the same",
   "url": "https://www.20k.org/episodes/boojstrikesback"
  },
  {
-  "n": 36,
+  "n": 42,
   "key": "trl-clear",
   "title": "Clear Music: Trends in trailer music (2023)",
   "url": "https://clearmusic.nl/powerful-trailer-music-cover-song-licensing-101/"
  },
  {
-  "n": 37,
+  "n": 43,
   "key": "trl-wrating",
   "title": "Wikipedia: Motion Picture Association film rating system",
   "url": "https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system"
  },
  {
-  "n": 38,
+  "n": 44,
   "key": "trl-moviemom",
   "title": "Movie Mom: MPAA makes unannounced change to trailer content (2009)",
   "url": "https://moviemom.com/mpaa-makes-unannounced-change/"
  },
  {
-  "n": 39,
+  "n": 45,
   "key": "trl-jackson",
   "title": "Jackson Murphy: How the movie rating screen was designed",
   "url": "https://jacksonmurphy.design/article/how-the-movie-rating-screen-was-designed"
  },
  {
-  "n": 40,
+  "n": 46,
   "key": "trl-jh",
   "title": "JH Movie Collection: Film rating system, with the yellow band",
   "url": "https://jhmovie.fandom.com/wiki/Motion_Picture_Association_film_rating_system"
  },
  {
-  "n": 41,
+  "n": 47,
   "key": "trl-globe",
   "title": "The Boston Globe: Hollywood debates making movie trailers shorter (2013)",
   "url": "https://www.bostonglobe.com/arts/2013/06/07/are-movie-trailers-too-long/O1kJckaQ6S5z1EnoQbpoSM/story.html"
  },
  {
-  "n": 42,
+  "n": 48,
   "key": "trl-deadline",
   "title": "Deadline: Studios decry ad-filled preshows (2025)",
   "url": "https://deadline.com/2025/07/movie-theater-ads-complaints-amc-plans-1236450035/"
  },
  {
-  "n": 43,
+  "n": 49,
   "key": "trl-cinemix",
   "title": "Cinemixtape: How long are movie previews? (2026)",
   "url": "https://cinemixtape.com/how-long-are-movie-previews/"
  },
  {
-  "n": 44,
+  "n": 50,
   "key": "trl-terabox",
   "title": "TeraBox News: How long are movie previews in 2026?",
   "url": "https://news.terabox.com/hub/how-long-are-previews-for-movies-and-when-does-the-film-actually-start"
  },
  {
-  "n": 45,
+  "n": 51,
   "key": "trl-varamc",
   "title": "Goodreads, reposting Variety: AMC to trim its preshow (2025)",
   "url": "https://www.goodreads.com/author_blog_posts/25990147-amc-theatres-to-trim-pre-show-by-4-to-5-minutes-ceo-says-we-don-t-lov"
  },
  {
-  "n": 46,
+  "n": 52,
   "key": "trl-thramc",
   "title": "The Hollywood Reporter: Commercials at AMC (2025)",
   "url": "https://www.hollywoodreporter.com/movies/movie-news/commercials-amc-movie-theaters-1236295446"
  },
  {
-  "n": 47,
+  "n": 53,
   "key": "trl-market",
   "title": "Marketplace: How are movie trailers selected? (2022)",
   "url": "https://marketplace.org/2022/10/21/how-are-movie-trailers-selected"
  },
  {
-  "n": 48,
+  "n": 54,
   "key": "trl-rt",
   "title": "Rotten Tomatoes: 10 years of The Phantom Menace (2009)",
   "url": "https://editorial.rottentomatoes.com/article/10-years-of-star-wars-episode-i-the-phantom-menace"
  },
  {
-  "n": 49,
+  "n": 55,
   "key": "trl-fantha",
   "title": "Fantha Tracks: The first trailer, 22 years on (2020)",
   "url": "https://www.fanthatracks.com/news/film-music-tv/22-years-ago-today-the-phantom-menace-trailer-1-arrived/"
  },
  {
-  "n": 50,
+  "n": 56,
   "key": "trl-duffy",
   "title": "R. Duffy: Star Wars and franchise management, quoting The New York Times of November 1998",
   "url": "https://medium.com/@duffycommaryan/star-wars-and-the-business-of-hollywood-franchise-management-part-i-8dbeb68d6867"
  },
  {
-  "n": 51,
+  "n": 57,
   "key": "trl-may4",
   "title": "May 4 Be With You: Fans bought Meet Joe Black tickets",
   "url": "https://may4bewithyou.com/in-1998-to-catch-the-phantom-menace-trailer-fans-bought-meet-joe-black-tickets-only-to-leave-once-it-played-ty95/"
  },
  {
-  "n": 52,
+  "n": 58,
   "key": "trl-fantha2",
   "title": "Fantha Tracks: The first trailer, 20 years on (2018)",
   "url": "https://www.fanthatracks.com/news/the-phantom-menace-first-trailer-it-was-twenty-years-ago-today/"
  },
  {
-  "n": 53,
+  "n": 59,
   "key": "trl-varspidey",
   "title": "Variety: Spider-Man trailer sets a record with 718.6 million views (2026)",
   "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-trailer-biggest-ever-break-record-1236694163/"
  },
  {
-  "n": 54,
+  "n": 60,
   "key": "trl-varbillion",
   "title": "Variety: First movie trailer to cross 1 billion views (2026)",
   "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-trailer-1-billion-views-first-history-1236697959/"
  },
  {
-  "n": 55,
+  "n": 61,
   "key": "trl-khaleej",
   "title": "Khaleej Times: Most-viewed movie trailers (November 2026)",
   "url": "https://www.khaleejtimes.com/entertainment/avengers-doomsday-most-viewed-movie-trailers-all-time"
  },
  {
-  "n": 56,
+  "n": 62,
   "key": "trl-gamesradar",
   "title": "GamesRadar: Spider-Man trailer crosses 1 billion views (2026)",
   "url": "https://www.gamesradar.com/entertainment/marvel-movies/after-breaking-gta-6s-record-the-spider-man-brand-new-day-trailer-has-crossed-1-billion-views-faster-than-any-movie-in-history/"
  },
  {
-  "n": 57,
+  "n": 63,
   "key": "trl-ole",
   "title": "WaveMetrix figures, as reported in March 2026",
   "url": "https://olemisssports.co.uk/spider-man-trailer-shatters-global-viewership-record-in-historic-24-hours/"
  },
  {
-  "n": 58,
+  "n": 64,
   "key": "trl-press",
   "title": "Fiji Sun, via PressReader: Lawsuit over a movie trailer (2022)",
   "url": "https://www.pressreader.com/fiji/fiji-sun/20221227/281698323818599"
  },
  {
-  "n": 59,
+  "n": 65,
   "key": "trl-rs",
   "title": "Rolling Stone: Ruling over the Yesterday trailer (2022)",
   "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/universal-studios-ana-de-armas-fans-false-advertising-court-ruling-1234651854/"
  },
  {
-  "n": 60,
+  "n": 66,
   "key": "trl-screenrant",
   "title": "Screen Rant: Yesterday lawsuit dismissed (2023)",
   "url": "https://screenrant.com/yesterday-lawsuit-ana-de-armas-dismissed/"
  },
  {
-  "n": 61,
+  "n": 67,
   "key": "trl-varyest",
   "title": "Variety: Yesterday trailer lawsuit settled (2024)",
   "url": "https://variety.com/2024/film/news/ana-de-armas-yesterday-trailer-lawsuit-settled-1235972010"
  },
  {
-  "n": 62,
+  "n": 68,
   "key": "trl-western",
   "title": "Western News: Spoilers can boost films' success (2021)",
   "url": "https://news.westernu.ca/2021/01/spoiler-alerts-boost-movie-success/"
  },
  {
-  "n": 63,
+  "n": 69,
   "key": "trl-ssrn",
   "title": "Ryoo, Wang and Lu: Do Spoilers Really Spoil? (2020)",
   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3619517"
  },
  {
-  "n": 64,
+  "n": 70,
   "key": "trl-dss",
   "title": "Decision Support Systems: Exploring the spoiler effect in the digital age",
   "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167923622000264"
  },
  {
-  "n": 65,
+  "n": 71,
   "key": "trl-brain",
   "title": "Frontiers in Neuroinformatics: Your brain on the movies (2017)",
   "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5742097/"
  },
  {
-  "n": 66,
+  "n": 72,
   "key": "trl-recut",
   "title": "Wikipedia: Re-cut trailer",
   "url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
  },
  {
-  "n": 67,
+  "n": 73,
   "key": "trl-aol",
   "title": "Mashable, via AOL: YouTube pulls the plug on AI trailer channels (2025)",
   "url": "https://www.aol.com/articles/youtube-pulls-plug-popular-ai-160052025.html"
  },
  {
-  "n": 68,
+  "n": 74,
   "key": "trl-dl1",
   "title": "Deadline: YouTube turns off ad revenue for fake trailer channels (March 2025)",
   "url": "https://deadline.com/2025/03/youtube-ad-revenue-fake-movie-trailer-screen-culture-1236354143/"
  },
  {
-  "n": 69,
+  "n": 75,
   "key": "trl-dl2",
   "title": "Deadline: YouTube shuts down AI trailer channels (December 2025)",
   "url": "https://deadline.com/2025/12/youtube-terminates-screen-culture-kh-studio-fake-ai-trailer-1236652506/"
  },
  {
-  "n": 70,
+  "n": 76,
   "key": "trl-yahooai",
   "title": "Yahoo News: YouTube terminates channels that made fake trailers (2025)",
   "url": "https://www.yahoo.com/news/articles/youtube-terminates-popular-channels-created-201337185.html"
+ },
+ {
+  "n": 77,
+  "key": "trl-gta1",
+  "title": "Wikipedia: 1st Golden Trailer Awards",
+  "url": "https://en.wikipedia.org/wiki/1st_Golden_Trailer_Awards"
+ },
+ {
+  "n": 78,
+  "key": "trl-gta",
+  "title": "Wikipedia: Golden Trailer Awards",
+  "url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
+ },
+ {
+  "n": 79,
+  "key": "trl-splash",
+  "title": "Splash Magazines: Golden Trailer Awards 2026",
+  "url": "https://splashmags.com/2026/06/golden-trailer-awards-2026-celebrating-the-art-of-movie-marketing/"
+ },
+ {
+  "n": 80,
+  "key": "trl-thrgta",
+  "title": "The Hollywood Reporter: 2026 Golden Trailer Awards winners",
+  "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-golden-trailer-awards-winners-list-1236608412/"
+ },
+ {
+  "n": 81,
+  "key": "trl-dlgta",
+  "title": "Deadline: Golden Trailer Awards 2026",
+  "url": "https://deadline.com/2026/05/golden-trailer-awards-2026-winners-list-1236929662/"
+ },
+ {
+  "n": 82,
+  "key": "trl-kine",
+  "title": "Kinephanos: The myth of the representative video game trailer (2017)",
+  "url": "https://www.kinephanos.ca/2017/exploring-the-myth-of-the-representative-video-game-trailer/"
+ },
+ {
+  "n": 83,
+  "key": "trl-dynasage",
+  "title": "DynaSage: Game trailers that showed games that weren't there yet (2026)",
+  "url": "https://blog.dynasage.com/2026/04/state-of-decay-3-trailer-was-basically.html"
+ },
+ {
+  "n": 84,
+  "key": "trl-techradar",
+  "title": "TechRadar: Did Ubisoft mislead gamers about Watch Dogs? (2014)",
+  "url": "https://www.techradar.com/news/gaming/consoles/did-ubisoft-mislead-gamers-about-watch-dogs-next-gen-graphics-1234788"
  }
 ]

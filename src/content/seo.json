@@ -59,7 +59,10 @@
   "fake": "The Shining recut, AI fakes and how to spot a fake trailer",
   "games": "Trailers for games, TV and books",
   "careful": "How to skip trailers, watch old ones or become an editor",
-  "odd": "Odd trailer facts: Machete, micro teasers and the Golden Fleece"
+  "odd": "Odd trailer facts: Machete, micro teasers and the Golden Fleece",
+  "jaws": "How Jaws changed movie advertising: 30 seconds, three nights",
+  "dare": "\"It's only a movie\": how horror trailers sold fear",
+  "awards": "Golden Trailer Awards: the Golden Fleece and who won in 2026"
  },
  "noticed": [
   [
@@ -117,6 +120,18 @@
   [
    "Nobody narrates them now",
    "/voice/#why-don-t-trailers-have-a-narrator-anymore"
+  ],
+  [
+   "Keep telling yourself it's only a movie",
+   "/dare/#what-is-the-it-s-only-a-movie-trailer"
+  ],
+  [
+   "The trailer was better than the film",
+   "/awards/#what-is-the-golden-fleece-award"
+  ],
+  [
+   "It says not actual gameplay",
+   "/games/#why-do-game-trailers-say-not-actual-gameplay"
   ]
  ],
  "aliases": {
@@ -135,6 +150,10 @@
   "what-was-the-first-recut-trailer": "shining parody remix",
   "is-there-a-rule-about-how-long-a-trailer-can-be": "limit 2:30 maximum",
   "what-if-flashing-images-are-a-problem": "epilepsy strobe seizure",
-  "how-is-a-trailer-structured": "three act formula parts"
+  "how-is-a-trailer-structured": "three act formula parts",
+  "what-is-the-golden-fleece-award": "best trailer bad movie award",
+  "why-do-game-trailers-say-not-actual-gameplay": "killzone fake gameplay cgi",
+  "what-was-so-new-about-the-jaws-advertising": "jaws tv spots shark marketing",
+  "did-fans-pay-to-see-the-phantom-menace-trailer": "star wars"
  }
 }

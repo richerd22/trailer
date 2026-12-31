@@ -190,5 +190,29 @@
   "answer": 0,
   "why": "It began in Grindhouse.",
   "section": "odd"
+ },
+ {
+  "q": "What did Jaws do with $700,000?",
+  "options": [
+   "Built the shark",
+   "Bought television time",
+   "Paid the star",
+   "Printed posters"
+  ],
+  "answer": 1,
+  "why": "For three nights before it opened.",
+  "section": "jaws"
+ },
+ {
+  "q": "What is the Golden Fleece for?",
+  "options": [
+   "The longest trailer",
+   "Making a weak film look good",
+   "The best sheep",
+   "Lowest budget"
+  ],
+  "answer": 1,
+  "why": "It's part of the Golden Trailer Awards.",
+  "section": "awards"
  }
 ]
