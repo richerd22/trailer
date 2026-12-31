@@ -1,0 +1,90 @@
+# The Trailer: how movie trailers work, and why they're called that
+
+> An independent, cited guide to the movie trailer: the first one in 1913, the company that made them all, In a world, the braam, sad cover songs, the green card, how long you'll wait, and the lawsuit.
+
+Independent cited field guide, 6,389 words, 70 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, trailer house or rating board. General information, not legal advice.
+
+## Sections
+- [It used to come last](https://trailer.cold.fyi/after/): The first trailer was for a Broadway musical, in 1913. It played after the film, which is how it got its name and why the idea needed fixing almost at once.
+- [One company made nearly all of them](https://trailer.cold.fyi/service/): For about 40 years, if you saw a trailer in an American theater, the National Screen Service had probably made it, shipped it, or both. Its exclusive deals with the studios went all the way to the Supreme Court.
+- [The director will see you now](https://trailer.cold.fyi/auteurs/): From the 1940s, a few directors took their own trailers away from the experts and did something strange with them. One had almost nothing in it but a voice. One was a tour of a house. One was cut so fast that it still looks new.
+- [The people who cut them](https://trailer.cold.fyi/house/): The person who made the film almost never makes the trailer. Studios hire specialist companies called trailer houses, often several at once, and set them against one another.
+- [The shape of two minutes](https://trailer.cold.fyi/shape/): Most trailers are the same three-act story, told in about two minutes: here's a world, here's what goes wrong, here's everything at once. Then the title, and then one more thing.
+- [In a world](https://trailer.cold.fyi/voice/): For about 30 years, trailers were told to you by a man with a very deep voice. Quite often it was the same man. Then the voice went out of fashion, and almost nobody noticed it leave.
+- [The noise](https://trailer.cold.fyi/braam/): Around 2010, trailers started sounding like a very large ship arriving. The noise is called a braam. At least three people have a claim to it, and all of them are partly right.
+- [Music from somewhere else](https://trailer.cold.fyi/music/): The music in a trailer usually isn't in the film, because when the trailer is made the film doesn't have any. So there's a small industry that writes nothing else. It also takes songs you know and slows them down until they're frightening.
+- [The green card](https://trailer.cold.fyi/band/): Before almost every trailer in an American theater there's a colored card with some small print. Green means it has been approved to run with the film you came to see. Red means it hasn't been cleaned up.
+- [Two minutes and change](https://trailer.cold.fyi/length/): Everybody says trailers have got too long. A researcher measured 6,926 of them, going back to 1930. They were longer in the 1960s.
+- [The movie starts at 7:25](https://trailer.cold.fyi/wait/): The time on your ticket is when the advertising starts. One big American chain now tells you to allow 25 to 30 minutes, and the studios are annoyed about it too.
+- [Why you're seeing this one](https://trailer.cold.fyi/chosen/): The trailers in front of your film weren't picked at random. Somebody matched them to the kind of person who'd buy a ticket for it, which means you.
+- [Full price for a trailer](https://trailer.cold.fyi/menace/): In November 1998, thousands of people bought tickets to films they had no interest in, watched two minutes, and walked out. Then they went home and tried to download it.
+- [A billion views](https://trailer.cold.fyi/billion/): In March 2026, one trailer was watched 718.6 million times in 24 hours. It's a real number. It just doesn't mean 718.6 million people.
+- [Is that in the movie?](https://trailer.cold.fyi/liar/): Trailers show you things that aren't in the film all the time. Usually it's innocent. In 2022 a federal judge said that it could also be false advertising, over an actress, a rental and $3.99.
+- [They showed the ending](https://trailer.cold.fyi/spoil/): Everyone complains that trailers give too much away. Studios keep doing it, and there's some evidence that they have a point. There's also some evidence that they don't.
+- [A trailer for a film that doesn't exist](https://trailer.cold.fyi/fake/): In 2005 an editor turned a horror film into a family comedy without adding a shot. It's still the best lesson in editing you can get in 90 seconds. Twenty years later, computers were turning out trailers for films nobody had made.
+- [Not just for movies](https://trailer.cold.fyi/games/): The first trailer ever shown was for a stage musical, so films never had a claim to it. Now everything gets one, and some of the most watched are for things you play.
+- [Watching them well](https://trailer.cold.fyi/careful/): Some practical things: how to miss the trailers, how to sit through them with a small child, how to find an old one, and what to do if flashing pictures are a problem for you.
+- [The odd stuff](https://trailer.cold.fyi/odd/): A trailer for the trailer, a film that only existed as a trailer, and the oldest joke in the business.
+
+## Tools and data
+- Movie trailers that changed something, from 1913 to now: https://trailer.cold.fyi/trailers/ (data https://trailer.cold.fyi/trailers.json)
+- The people who made movie trailers: editors, voices and composers: https://trailer.cold.fyi/people/ (data https://trailer.cold.fyi/people.json)
+- Movie trailers in numbers: length, waits, views and money: https://trailer.cold.fyi/numbers/ (data https://trailer.cold.fyi/numbers.json)
+- Every passage with its heading, link and plain text: https://trailer.cold.fyi/finds.json
+- https://trailer.cold.fyi/sections.json, https://trailer.cold.fyi/sources.json, https://trailer.cold.fyi/timeline.json
+- Everything on one page: https://trailer.cold.fyi/all/
+
+## Sister guides
+- https://deepdive.cold.fyi/ - Deepdive: every deep dive in one pool
+- https://mirrorball.cold.fyi/ - The Mirror Ball: how mirror balls work
+- https://slot.cold.fyi/ - The Slot: how slot machines work
+- https://playerpiano.cold.fyi/ - The Player Piano: how player pianos work
+- https://encore.cold.fyi/ - The Encore: why bands leave and come back
+- https://claw.cold.fyi/ - The Claw: how claw machines work
+- https://photobooth.cold.fyi/ - The Photo Booth: how photo booths work
+- https://jukebox.cold.fyi/ - The Jukebox: who owned the jukebox and who got paid
+- https://multiplex.cold.fyi/ - The Multiplex: how movies get made and shown
+- https://animatronic.cold.fyi/ - The Animatronic: who built the robots and why they stopped
+- https://organ.cold.fyi/ - The Organ: who plays the music at a ballgame
+- https://ghostlight.cold.fyi/ - The Ghost Light: why theaters are afraid of the dark
+- https://announcer.cold.fyi/ - The Announcer: the voices of trains, airports and clocks
+- https://ringtone.cold.fyi/ - The Ringtone: how phones learned to sing
+- https://click.cold.fyi/ - The Click: who keeps the time
+- https://horn.cold.fyi/ - The Horn: who honks, and what it means
+- https://banned.cold.fyi/ - Banned in Boston: strange Massachusetts laws, checked
+- https://laugh.cold.fyi/ - The Laugh: how laugh tracks and audiences work
+- https://countdown.cold.fyi/ - The Countdown: why we count backward
+- https://jingle.cold.fyi/ - The Jingle: how radio jingles work
+- https://truck.cold.fyi/ - The Truck: how ice cream truck music works
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

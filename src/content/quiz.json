@@ -1,0 +1,194 @@
+[
+ {
+  "q": "Why were early trailers a bad idea at the end of the film?",
+  "options": [
+   "They caught fire",
+   "People left",
+   "They were silent",
+   "They cost extra"
+  ],
+  "answer": 1,
+  "why": "So they moved to the front.",
+  "section": "after"
+ },
+ {
+  "q": "What was the first trailer for?",
+  "options": [
+   "A Western",
+   "A stage musical",
+   "A soap",
+   "A war"
+  ],
+  "answer": 1,
+  "why": "The Pleasure Seekers, in 1913.",
+  "section": "after"
+ },
+ {
+  "q": "Who never appears in the Citizen Kane trailer?",
+  "options": [
+   "The cast",
+   "Orson Welles",
+   "The film's title",
+   "A microphone"
+  ],
+  "answer": 1,
+  "why": "You only hear him.",
+  "section": "auteurs"
+ },
+ {
+  "q": "How much of Psycho is in its famous trailer?",
+  "options": [
+   "All of it",
+   "Half",
+   "None",
+   "The ending"
+  ],
+  "answer": 2,
+  "why": "It's a tour of the set.",
+  "section": "auteurs"
+ },
+ {
+  "q": "What is a trailer house?",
+  "options": [
+   "A theater lobby",
+   "A company that makes trailers",
+   "A film archive",
+   "A caravan"
+  ],
+  "answer": 1,
+  "why": "Studios often hire several at once.",
+  "section": "house"
+ },
+ {
+  "q": "Why did Don LaFontaine record his first trailer?",
+  "options": [
+   "He won a contest",
+   "The announcer missed the session",
+   "He owned MGM",
+   "A bet"
+  ],
+  "answer": 1,
+  "why": "He was the engineer.",
+  "section": "voice"
+ },
+ {
+  "q": "What did Mike Zarin record for the Inception teaser?",
+  "options": [
+   "Whales",
+   "Subway trains",
+   "A tuba",
+   "Thunder"
+  ],
+  "answer": 1,
+  "why": "He took a recorder underground.",
+  "section": "braam"
+ },
+ {
+  "q": "Which song is credited with starting the sad covers?",
+  "options": [
+   "\"Creep\"",
+   "\"Imagine\"",
+   "\"Jingle Bells\"",
+   "\"Yesterday\""
+  ],
+  "answer": 0,
+  "why": "In the trailer for The Social Network.",
+  "section": "music"
+ },
+ {
+  "q": "What does a green band tell you?",
+  "options": [
+   "The film is for children",
+   "The trailer was approved to run with the feature",
+   "The film is good",
+   "It's in 3D"
+  ],
+  "answer": 1,
+  "why": "It isn't a film rating.",
+  "section": "band"
+ },
+ {
+  "q": "When were trailers longest, on average?",
+  "options": [
+   "The 1930s",
+   "The mid-1960s",
+   "The 1990s",
+   "Now"
+  ],
+  "answer": 1,
+  "why": "Often past 140 seconds.",
+  "section": "length"
+ },
+ {
+  "q": "How long does AMC tell you to allow?",
+  "options": [
+   "5 minutes",
+   "10 minutes",
+   "25 to 30 minutes",
+   "An hour"
+  ],
+  "answer": 2,
+  "why": "For ads and trailers together.",
+  "section": "wait"
+ },
+ {
+  "q": "What did fans buy tickets to in 1998 to see a trailer?",
+  "options": [
+   "Titanic",
+   "Meet Joe Black",
+   "Jaws",
+   "Toy Story"
+  ],
+  "answer": 1,
+  "why": "Then they left.",
+  "section": "menace"
+ },
+ {
+  "q": "How many views did Spider-Man: Brand New Day get in a day?",
+  "options": [
+   "7 million",
+   "71 million",
+   "718.6 million",
+   "7 billion"
+  ],
+  "answer": 2,
+  "why": "A view isn't a person.",
+  "section": "billion"
+ },
+ {
+  "q": "How much was the rental in the Yesterday lawsuit?",
+  "options": [
+   "$3.99",
+   "$39",
+   "$399",
+   "Free"
+  ],
+  "answer": 0,
+  "why": "Each.",
+  "section": "liar"
+ },
+ {
+  "q": "What did Robert Ryang turn The Shining into?",
+  "options": [
+   "A musical",
+   "A family comedy",
+   "A cooking show",
+   "A Western"
+  ],
+  "answer": 1,
+  "why": "Without a new shot.",
+  "section": "fake"
+ },
+ {
+  "q": "Which joke trailer became a real film?",
+  "options": [
+   "Machete",
+   "Psycho",
+   "Jaws",
+   "The Birds"
+  ],
+  "answer": 0,
+  "why": "It began in Grindhouse.",
+  "section": "odd"
+ }
+]
