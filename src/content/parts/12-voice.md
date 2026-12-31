@@ -20,6 +20,12 @@ Nobody announced it. Titles on screen do the same work, and they can be swapped 
 
 It hasn't vanished. Comedies use it as a joke, and radio still needs somebody to say the title.
 
+### Has a woman ever narrated a big trailer?
+
+A few have, and it took until 2000 for people to notice one. Melissa Disney read the trailer for *Gone in 60 Seconds*, with Nicolas Cage and a lot of cars, and it's widely given as one of the first from a major studio with a woman's voice.[^trl-thrbell][^trl-wdisney]
+
+*The Hollywood Reporter* spotted the sting in it. When studios finally tired of the deep male voice, they mostly didn't try a different one. They stopped using a voice.[^trl-thrbell]
+
 ### Who else did it?
 
 A small club, nearly all men, who split most of the work between them. The 2013 comedy *In a World...* is about a woman trying to get into it. There's more on [how the voices of public places are chosen](https://announcer.cold.fyi/) in a guide of its own.

@@ -48,6 +48,22 @@
   "source_url": "https://variety.com/2004/film/markets-festivals/trailer-pioneer-kuehn-dies-1117899327/"
  },
  {
+  "name": "People turned away from a trailer festival",
+  "year": "1970s",
+  "kind": "People",
+  "figure": "About 600",
+  "detail": "It ran three and a half hours.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "Trailers scored by John Beal",
+  "year": "1970s on",
+  "kind": "People",
+  "figure": "More than 2,000",
+  "detail": "Over 30 years.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
   "name": "Jaws",
   "year": "1975",
   "kind": "Length",
@@ -64,12 +80,36 @@
   "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
  },
  {
+  "name": "Kaleidoscope's income in a year",
+  "year": "1978",
+  "kind": "Money",
+  "figure": "$4.5 million",
+  "detail": "With 54 people.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
   "name": "Trailer for California Suite",
   "year": "1979",
   "kind": "Money",
   "figure": "More than $45,000",
   "detail": "",
   "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "Cost of a trailer",
+  "year": "1979",
+  "kind": "Money",
+  "figure": "$10,000 to $50,000",
+  "detail": "And several months.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "Cost of one trailer print",
+  "year": "1981",
+  "kind": "Money",
+  "figure": "About $60",
+  "detail": "Rented to theaters for $10.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
  },
  {
   "name": "Meet Joe Black, one Manhattan theater, Monday",
@@ -112,12 +152,28 @@
   "source_url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
  },
  {
+  "name": "Trailers and related items in the Academy's collection",
+  "year": "2010",
+  "kind": "Archive",
+  "figure": "More than 60,000",
+  "detail": "The largest known collection on film.",
+  "source_url": "https://www.oscars.org/film-archive/collections/packard-humanities-institute-collection"
+ },
+ {
   "name": "Top pay for a long music cue",
   "year": "2010s",
   "kind": "Money",
   "figure": "Up to $100,000",
   "detail": "On a big film's trailer.",
   "source_url": "https://www.soundonsound.com/music-business/all-about-library-music-part-6"
+ },
+ {
+  "name": "Footage supplied for The Dark Knight Rises",
+  "year": "2012",
+  "kind": "Making",
+  "figure": "About 40 minutes",
+  "detail": "For the whole campaign.",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
  },
  {
   "name": "Films in the main spoiler study",
@@ -136,6 +192,14 @@
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
  },
  {
+  "name": "Thirty seconds during the Super Bowl",
+  "year": "2017",
+  "kind": "Money",
+  "figure": "$5 million",
+  "detail": "Airtime only.",
+  "source_url": "https://www.cmu.edu/news/stories/archives/2017/january/super-bowl-ads.html"
+ },
+ {
   "name": "Starting fee for a trailer",
   "year": "2018",
   "kind": "Money",
@@ -149,6 +213,14 @@
   "kind": "People",
   "figure": "Four or five days",
   "detail": "",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
+ },
+ {
+  "name": "Usual number of versions",
+  "year": "2018",
+  "kind": "Making",
+  "figure": "More than 30",
+  "detail": "Some trailers reach 100.",
   "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
  },
  {
@@ -246,5 +318,13 @@
   "figure": "119",
   "detail": "Nineteen of them presented on stage.",
   "source_url": "https://www.hollywoodreporter.com/movies/movie-news/2026-golden-trailer-awards-winners-list-1236608412/"
+ },
+ {
+  "name": "Thirty seconds during the Super Bowl, later",
+  "year": "2026",
+  "kind": "Money",
+  "figure": "$8 million or more",
+  "detail": "Some reports say $10 million.",
+  "source_url": "https://www.yahoo.com/entertainment/movies/articles/super-bowl-lx-movie-trailers-192216961.html"
  }
 ]

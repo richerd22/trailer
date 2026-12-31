@@ -16,6 +16,14 @@
   "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane_trailer"
  },
  {
+  "name": "Saul Bass",
+  "year": "1955",
+  "kind": "Designer",
+  "place": "United States",
+  "detail": "Gave films a single image, such as the crooked arm.",
+  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
+ },
+ {
   "name": "Cecil B. DeMille",
   "year": "1956",
   "kind": "Director",
@@ -29,14 +37,6 @@
   "kind": "Director",
   "place": "United States",
   "detail": "Showed people around the motel.",
-  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
- },
- {
-  "name": "Saul Bass",
-  "year": "1955",
-  "kind": "Designer",
-  "place": "United States",
-  "detail": "Gave films a single image, such as the crooked arm.",
   "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
  },
  {
@@ -72,11 +72,67 @@
   "source_url": "https://www.cbsnews.com/news/almanac-don-lafontaine-the-voice-of-movie-trailers/"
  },
  {
-  "name": "Mark Woollen",
-  "year": "2010",
-  "kind": "Trailer maker",
+  "name": "Stephen Frankfurt",
+  "year": "1968",
+  "kind": "Designer",
+  "place": "New York",
+  "detail": "An advertising man who sold Rosemary's Baby with a baby carriage and Alien with an egg.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "John Beal",
+  "year": "1970s",
+  "kind": "Composer",
   "place": "Los Angeles",
-  "detail": "Cut the trailer for The Social Network.",
+  "detail": "Wrote original music for more than 2,000 trailers.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
+  "name": "Albert Brooks",
+  "year": "1979",
+  "kind": "Director",
+  "place": "Los Angeles",
+  "detail": "Shot a trailer in 3-D for an audience with no glasses.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "Carol Twombly",
+  "year": "1989",
+  "kind": "Designer",
+  "place": "California",
+  "detail": "Drew Trajan, from the lettering on a Roman column.",
+  "source_url": "https://posterwire.com/one-font-to-rule-them-all/"
+ },
+ {
+  "name": "Jeff Joseph",
+  "year": "1990s",
+  "kind": "Archive",
+  "place": "Los Angeles",
+  "detail": "Built the largest known collection of trailers on film.",
+  "source_url": "https://www.oscars.org/film-archive/collections/packard-humanities-institute-collection"
+ },
+ {
+  "name": "Melissa Disney",
+  "year": "2000",
+  "kind": "Voice",
+  "place": "Los Angeles",
+  "detail": "Read the trailer for Gone in 60 Seconds, one of the first big ones with a woman's voice.",
+  "source_url": "https://www.hollywoodreporter.com/news/general-news/lake-bells-a-world-asks-602872/"
+ },
+ {
+  "name": "Robert Ryang",
+  "year": "2005",
+  "kind": "Editor",
+  "place": "New York",
+  "detail": "Turned The Shining into a comedy.",
+  "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
+ },
+ {
+  "name": "Thomas Bergersen and Nick Phoenix",
+  "year": "2006",
+  "kind": "Composer",
+  "place": "Los Angeles",
+  "detail": "Founded Two Steps From Hell.",
   "source_url": "https://www.dfirentals.com/news/how-are-movie-trailers-made"
  },
  {
@@ -86,6 +142,14 @@
   "place": "New York",
   "detail": "Recorded subway trains for the first Inception teaser.",
   "source_url": "https://richardpryn.com/braaams/"
+ },
+ {
+  "name": "Mark Woollen",
+  "year": "2010",
+  "kind": "Trailer maker",
+  "place": "Los Angeles",
+  "detail": "Cut the trailer for The Social Network.",
+  "source_url": "https://www.dfirentals.com/news/how-are-movie-trailers-made"
  },
  {
   "name": "Hans Zimmer",
@@ -102,22 +166,6 @@
   "place": "United States",
   "detail": "Wrote \"Mind Heist\" for the last Inception trailer.",
   "source_url": "https://en.wikipedia.org/wiki/Zack_Hemsey"
- },
- {
-  "name": "Thomas Bergersen and Nick Phoenix",
-  "year": "2006",
-  "kind": "Composer",
-  "place": "Los Angeles",
-  "detail": "Founded Two Steps From Hell.",
-  "source_url": "https://www.dfirentals.com/news/how-are-movie-trailers-made"
- },
- {
-  "name": "Robert Ryang",
-  "year": "2005",
-  "kind": "Editor",
-  "place": "New York",
-  "detail": "Turned The Shining into a comedy.",
-  "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
  },
  {
   "name": "Stephen Follows",

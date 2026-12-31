@@ -49,6 +49,13 @@
   "source_url": "https://caselaw.findlaw.com/court/us-supreme-court/349/322.html"
  },
  {
+  "date": "1955-12",
+  "label": "Struck down",
+  "detail": "A court orders an end to National Screen's exclusive contracts. An appeals court later reverses it.",
+  "era": "National Screen",
+  "source_url": "https://www.courtlistener.com/opinion/7013147/lawlor-v-national-screen-service-co/"
+ },
+ {
   "date": "1956",
   "label": "A lecture",
   "detail": "DeMille talks for 10 minutes.",
@@ -105,11 +112,39 @@
   "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
  },
  {
+  "date": "1977",
+  "label": "A year early",
+  "detail": "The Superman teaser arrives more than a year before the film.",
+  "era": "Trailer houses",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "date": "1989",
+  "label": "Trajan",
+  "detail": "Adobe releases the typeface that ends up on everything.",
+  "era": "Trailer houses",
+  "source_url": "https://posterwire.com/one-font-to-rule-them-all/"
+ },
+ {
   "date": "1993",
   "label": "Music to order",
   "detail": "Immediate Music starts writing just for trailers.",
   "era": "Trailer houses",
   "source_url": "https://www.dfirentals.com/news/how-are-movie-trailers-made"
+ },
+ {
+  "date": "1993-06",
+  "label": "Downloadable",
+  "detail": "Studios put trailers on CompuServe and AOL.",
+  "era": "Trailer houses",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
+  "date": "1996-01",
+  "label": "The White House",
+  "detail": "Independence Day runs a teaser during the Super Bowl.",
+  "era": "Trailer houses",
+  "source_url": "https://www.cmu.edu/news/stories/archives/2017/january/super-bowl-ads.html"
  },
  {
   "date": "1998-11-17",
@@ -168,6 +203,13 @@
   "source_url": "https://en.wikipedia.org/wiki/BRAAAM"
  },
  {
+  "date": "2010-01",
+  "label": "The vault",
+  "detail": "The Academy starts sorting 60,000 trailers.",
+  "era": "Online",
+  "source_url": "https://www.oscars.org/film-archive/collections/packard-humanities-institute-collection"
+ },
+ {
   "date": "2013-05",
   "label": "To accompany this feature",
   "detail": "The green card changes again.",
@@ -175,11 +217,32 @@
   "source_url": "https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system"
  },
  {
+  "date": "2013-10",
+  "label": "Not enough driving",
+  "detail": "An appeals court rejects the case against Drive.",
+  "era": "Online",
+  "source_url": "https://journals.law.harvard.edu/jsel/wp-content/uploads/sites/78/2023/08/HLS206-1.pdf"
+ },
+ {
   "date": "2014",
   "label": "Two minutes, please",
   "detail": "Theater owners ask for shorter trailers.",
   "era": "Online",
   "source_url": "https://stephenfollows.com/p/have-movie-trailers-always-been-this-long?r=9uz4"
+ },
+ {
+  "date": "2016-04",
+  "label": "A trailer first",
+  "detail": "Jason Bourne opens with a trailer for its own trailer.",
+  "era": "Online",
+  "source_url": "https://entertainment.slashdot.org/story/16/04/22/187202/why-movie-trailers-now-begin-with-five-second-ads-for-themselves"
+ },
+ {
+  "date": "2018-04",
+  "label": "Peter Rabbit",
+  "detail": "A horror trailer plays to a room of small children.",
+  "era": "Online",
+  "source_url": "https://www.newsweek.com/movie-theatre-plays-hereditary-horror-trailer-peter-rabbit-parents-and-903655"
  },
  {
   "date": "2022-12",

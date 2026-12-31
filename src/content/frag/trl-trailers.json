@@ -40,6 +40,14 @@
   "source_url": "https://en.wikipedia.org/wiki/Citizen_Kane_trailer"
  },
  {
+  "name": "Casablanca",
+  "year": "1942",
+  "kind": "Editing",
+  "place": "Hollywood",
+  "detail": "Has a line that isn't in the film.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
   "name": "The Ten Commandments",
   "year": "1956",
   "kind": "Directors",
@@ -88,6 +96,14 @@
   "source_url": "https://www.cbsnews.com/news/almanac-don-lafontaine-the-voice-of-movie-trailers/"
  },
  {
+  "name": "Rosemary's Baby",
+  "year": "1968",
+  "kind": "Teaser",
+  "place": "New York",
+  "detail": "The outline of a baby carriage.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
   "name": "The Last House on the Left",
   "year": "1972",
   "kind": "Dare",
@@ -112,6 +128,14 @@
   "source_url": "https://ultimatepopculture.fandom.com/wiki/Jaws_(film)"
  },
  {
+  "name": "Superman",
+  "year": "1977",
+  "kind": "Teaser",
+  "place": "New York",
+  "detail": "Names flying through space, more than a year early.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
   "name": "California Suite",
   "year": "1978",
   "kind": "Money",
@@ -128,12 +152,60 @@
   "source_url": "https://soundtrackspecialist.tumblr.com/"
  },
  {
+  "name": "Real Life",
+  "year": "1979",
+  "kind": "Directors",
+  "place": "Los Angeles",
+  "detail": "Shot in 3-D, for people without the glasses.",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "name": "Zaxxon",
+  "year": "1982",
+  "kind": "Game",
+  "place": "Television",
+  "detail": "A commercial that may be the first game trailer.",
+  "source_url": "https://www.kinephanos.ca/2017/exploring-the-myth-of-the-representative-video-game-trailer/"
+ },
+ {
+  "name": "Super Mario Bros., online",
+  "year": "1993",
+  "kind": "First",
+  "place": "CompuServe",
+  "detail": "One of the first trailers anyone could download.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
+  "name": "Independence Day",
+  "year": "1996",
+  "kind": "Teaser",
+  "place": "Super Bowl",
+  "detail": "Made the game a place to launch a film.",
+  "source_url": "https://www.cmu.edu/news/stories/archives/2017/january/super-bowl-ads.html"
+ },
+ {
   "name": "The Phantom Menace",
   "year": "1998",
   "kind": "Events",
   "place": "United States",
   "detail": "People bought tickets to other films to see it.",
   "source_url": "https://editorial.rottentomatoes.com/article/10-years-of-star-wars-episode-i-the-phantom-menace"
+ },
+ {
+  "name": "Gone in 60 Seconds",
+  "year": "2000",
+  "kind": "Voice",
+  "place": "Hollywood",
+  "detail": "Narrated by a woman, which was rare.",
+  "source_url": "https://www.hollywoodreporter.com/news/general-news/lake-bells-a-world-asks-602872/"
+ },
+ {
+  "name": "Spider-Man, the web",
+  "year": "2001",
+  "kind": "Teaser",
+  "place": "New York",
+  "detail": "A helicopter caught between the Twin Towers. Pulled after September 11.",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
  },
  {
   "name": "The Shining, recut",
@@ -184,12 +256,36 @@
   "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
  },
  {
+  "name": "Drive",
+  "year": "2011",
+  "kind": "Court",
+  "place": "Michigan",
+  "detail": "A viewer sued over how little driving there was, and lost.",
+  "source_url": "https://journals.law.harvard.edu/jsel/wp-content/uploads/sites/78/2023/08/HLS206-1.pdf"
+ },
+ {
   "name": "John Carter, recut",
   "year": "2012",
   "kind": "Recut",
   "place": "United States",
   "detail": "Fans make the trailer they wanted.",
   "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
+ },
+ {
+  "name": "Jason Bourne",
+  "year": "2016",
+  "kind": "Editing",
+  "place": "Online",
+  "detail": "Opened with a five-second trailer for itself.",
+  "source_url": "https://entertainment.slashdot.org/story/16/04/22/187202/why-movie-trailers-now-begin-with-five-second-ads-for-themselves"
+ },
+ {
+  "name": "Hereditary, before Peter Rabbit",
+  "year": "2018",
+  "kind": "Events",
+  "place": "Western Australia",
+  "detail": "The wrong trailer, in front of the wrong audience.",
+  "source_url": "https://www.newsweek.com/movie-theatre-plays-hereditary-horror-trailer-peter-rabbit-parents-and-903655"
  },
  {
   "name": "Yesterday",

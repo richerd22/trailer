@@ -62,7 +62,14 @@
   "odd": "Odd trailer facts: Machete, micro teasers and the Golden Fleece",
   "jaws": "How Jaws changed movie advertising: 30 seconds, three nights",
   "dare": "\"It's only a movie\": how horror trailers sold fear",
-  "awards": "Golden Trailer Awards: the Golden Fleece and who won in 2026"
+  "awards": "Golden Trailer Awards: the Golden Fleece and who won in 2026",
+  "night": "How a movie trailer gets made: 30 versions and a night shift",
+  "small": "1970s movie trailers: Alien, Superman and the small shops",
+  "letters": "The movie trailer font: Trajan, and why it was everywhere",
+  "bowl": "Super Bowl movie trailers: what 30 seconds costs, and why",
+  "law": "Can a trailer be false advertising? Drive, Yesterday and others",
+  "wrong": "Wrong trailer, wrong movie: Hereditary before Peter Rabbit",
+  "vault": "Where old movie trailers are kept, and who owns them"
  },
  "noticed": [
   [
@@ -132,6 +139,22 @@
   [
    "It says not actual gameplay",
    "/games/#why-do-game-trailers-say-not-actual-gameplay"
+  ],
+  [
+   "The same Roman letters on every film",
+   "/letters/#what-font-is-used-in-movie-trailers-and-posters"
+  ],
+  [
+   "That was not a trailer for kids",
+   "/wrong/#did-a-cinema-really-show-a-horror-trailer-before-peter-rabbit"
+  ],
+  [
+   "A movie trailer in the middle of the Super Bowl",
+   "/bowl/#why-are-there-movie-trailers-during-the-super-bowl"
+  ],
+  [
+   "The trailer promised more action",
+   "/law/#has-anyone-sued-because-a-trailer-made-a-film-look-more-exciting"
   ]
  ],
  "aliases": {
@@ -154,6 +177,13 @@
   "what-is-the-golden-fleece-award": "best trailer bad movie award",
   "why-do-game-trailers-say-not-actual-gameplay": "killzone fake gameplay cgi",
   "what-was-so-new-about-the-jaws-advertising": "jaws tv spots shark marketing",
-  "did-fans-pay-to-see-the-phantom-menace-trailer": "star wars"
+  "did-fans-pay-to-see-the-phantom-menace-trailer": "star wars",
+  "what-font-is-used-in-movie-trailers-and-posters": "typeface lettering title roman capitals",
+  "how-much-does-a-super-bowl-trailer-cost": "super bowl price ad commercial",
+  "are-old-movie-trailers-in-the-public-domain": "copyright free to use",
+  "how-many-versions-does-a-trailer-go-through": "revisions drafts edits",
+  "did-a-cinema-really-show-a-horror-trailer-before-peter-rabbit": "wrong trailer mistake kids hereditary",
+  "has-a-woman-ever-narrated-a-big-trailer": "female narrator",
+  "where-are-old-movie-trailers-kept": "archive collection lost films"
  }
 }

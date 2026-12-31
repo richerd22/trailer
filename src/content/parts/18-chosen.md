@@ -8,6 +8,12 @@ By matching. A family film gets family films, and a horror film gets horror. Cha
 
 Studios care about it a great deal. A trailer in front of the right hit is worth more than the same trailer anywhere else. The studio that made the film you're watching usually gets the best places for its own.
 
+### Do studios pay theaters to play them?
+
+Mostly it's a trade. A studio that lets you have its big film expects you to play a couple of its trailers with it. With *Black Adam*, in 2022, one chain had to run two for Warner Bros., out of the five it allows. For the next Marvel film nearly two dozen studios wanted a place in front of it.[^trl-market]
+
+That chain said it doesn't charge. Another owner told *Marketplace* that some of the big studios do pay.[^trl-market]
+
 ### What does it mean when a trailer is "attached" to a film?
 
 That it travels with it. It has been agreed, by the studio or the chain, that this trailer plays with that movie. In the days of film, it could be physically joined to the front of the first reel, and a projectionist would have had to cut it off.

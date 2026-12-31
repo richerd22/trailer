@@ -14,6 +14,12 @@ It gave it something to carry. The trailer was put on the official website in th
 
 Until then, a trailer was something that happened to you. From then on, people went looking for them.
 
+### Was it the first trailer on the internet?
+
+No, it was five years late. In the summer of 1993 Disney put clips from *Super Mario Bros.* and two other films on CompuServe, a dial-up service that charged by the hour. Columbia did the same on AOL with *In the Line of Fire*.[^trl-wiki]
+
+Very few people had the patience. *Star Wars* gave them some.
+
 ### Is that why trailers now have premieres?
 
 It's where it starts. Once a trailer can be an event, you can sell the event. A studio can announce a trailer for the trailer, and does.

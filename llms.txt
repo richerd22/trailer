@@ -2,15 +2,19 @@
 
 > An independent, cited guide to the movie trailer: the first one in 1913, the company that made them all, In a world, the braam, sad cover songs, the green card, how long you'll wait, and the lawsuit.
 
-Independent cited field guide, 7,344 words, 84 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, trailer house or rating board. General information, not legal advice.
+Independent cited field guide, 11,390 words, 109 sources, updated December 2026. Independent. Not affiliated with any studio, theater chain, trailer house or rating board. General information, not legal advice.
 
 ## Sections
 - [It used to come last](https://trailer.cold.fyi/after/): The first trailer was for a Broadway musical, in 1913. It played after the film, which is how it got its name and why the idea needed fixing almost at once.
 - [One company made nearly all of them](https://trailer.cold.fyi/service/): For about 40 years, if you saw a trailer in an American theater, the National Screen Service had probably made it, shipped it, or both. Its exclusive deals with the studios went all the way to the Supreme Court.
 - [The director will see you now](https://trailer.cold.fyi/auteurs/): From the 1940s, a few directors took their own trailers away from the experts and did something strange with them. One had almost nothing in it but a voice. One was a tour of a house. One was cut so fast that it still looks new.
+- [Four people and a cutting room](https://trailer.cold.fyi/small/): In the 1960s a handful of people left the studios and started cutting trailers in small rooms. Within 10 years the company that used to make nearly all of them had stopped.
 - [The people who cut them](https://trailer.cold.fyi/house/): The person who made the film almost never makes the trailer. Studios hire specialist companies called trailer houses, often several at once, and set them against one another.
+- [Version 47](https://trailer.cold.fyi/night/): Three or four companies race to cut the same trailer from footage that isn't finished. The winner then changes it 30 times, sometimes 100, often in the middle of the night.
 - [The one that came into your house](https://trailer.cold.fyi/jaws/): For three nights in June 1975, you couldn't watch American television without meeting a shark. The studio spent $700,000 on 30-second trailers, and after that no big film could afford to stay in the theater.
+- [Eight million dollars, thirty seconds](https://trailer.cold.fyi/bowl/): In 1996 a film blew up the White House in the middle of a football game, and every studio wanted to be in the next one. The price has gone up by more than half in the last nine years.
 - [I dare you](https://trailer.cold.fyi/dare/): Cheap films couldn't show you stars, so their trailers sold you your own nerves. The most famous line in the business was written to stop you fainting.
+- [The letters](https://trailer.cold.fyi/letters/): One typeface was on so many movie titles that designers had a rule about it: if you can't decide, use that one. It was copied from a Roman column that's about 1,900 years old.
 - [The shape of two minutes](https://trailer.cold.fyi/shape/): Most trailers are the same three-act story, told in about two minutes: here's a world, here's what goes wrong, here's everything at once. Then the title, and then one more thing.
 - [In a world](https://trailer.cold.fyi/voice/): For about 30 years, trailers were told to you by a man with a very deep voice. Quite often it was the same man. Then the voice went out of fashion, and almost nobody noticed it leave.
 - [The noise](https://trailer.cold.fyi/braam/): Around 2010, trailers started sounding like a very large ship arriving. The noise is called a braam. At least three people have a claim to it, and all of them are partly right.
@@ -19,14 +23,17 @@ Independent cited field guide, 7,344 words, 84 sources, updated December 2026. I
 - [Two minutes and change](https://trailer.cold.fyi/length/): Everybody says trailers have got too long. A researcher measured 6,926 of them, going back to 1930. They were longer in the 1960s.
 - [The movie starts at 7:25](https://trailer.cold.fyi/wait/): The time on your ticket is when the advertising starts. One big American chain now tells you to allow 25 to 30 minutes, and the studios are annoyed about it too.
 - [Why you're seeing this one](https://trailer.cold.fyi/chosen/): The trailers in front of your film weren't picked at random. Somebody matched them to the kind of person who'd buy a ticket for it, which means you.
+- [The wrong trailer](https://trailer.cold.fyi/wrong/): Now and then a theater plays the wrong one. It's always horror, and it's always in front of small children.
 - [Full price for a trailer](https://trailer.cold.fyi/menace/): In November 1998, thousands of people bought tickets to films they had no interest in, watched two minutes, and walked out. Then they went home and tried to download it.
 - [A billion views](https://trailer.cold.fyi/billion/): In March 2026, one trailer was watched 718.6 million times in 24 hours. It's a real number. It just doesn't mean 718.6 million people.
 - [Is that in the movie?](https://trailer.cold.fyi/liar/): Trailers show you things that aren't in the film all the time. Usually it's innocent. In 2022 a federal judge said that it could also be false advertising, over an actress, a rental and $3.99.
+- [The case against the trailer](https://trailer.cold.fyi/law/): Moviegoers have been taking trailers to court for years, and mostly losing. The interesting part is the question the judges keep having to answer: is this a film, or is it an ad for one?
 - [They showed the ending](https://trailer.cold.fyi/spoil/): Everyone complains that trailers give too much away. Studios keep doing it, and there's some evidence that they have a point. There's also some evidence that they don't.
 - [A trailer for a film that doesn't exist](https://trailer.cold.fyi/fake/): In 2005 an editor turned a horror film into a family comedy without adding a shot. It's still the best lesson in editing you can get in 90 seconds. Twenty years later, computers were turning out trailers for films nobody had made.
 - [The Golden Fleece](https://trailer.cold.fyi/awards/): There's an awards show for trailers. It has 119 categories, and one of them is for making a bad film look good.
 - [Not just for movies](https://trailer.cold.fyi/games/): The first trailer ever shown was for a stage musical, so films never had a claim to it. Now everything gets one, and some of the most watched are for things you play.
 - [Watching them well](https://trailer.cold.fyi/careful/): Some practical things: how to miss the trailers, how to sit through them with a small child, how to find an old one, and what to do if flashing pictures are a problem for you.
+- [Sixty thousand of them](https://trailer.cold.fyi/vault/): Trailers were supposed to be sent back or destroyed. Thousands survived because somebody fished them out of a bin, and for some lost films a trailer is all there is left.
 - [The odd stuff](https://trailer.cold.fyi/odd/): A trailer for the trailer, a film that only existed as a trailer, and the oldest joke in the business.
 
 ## Tools and data

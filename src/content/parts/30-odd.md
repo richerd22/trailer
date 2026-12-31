@@ -6,7 +6,7 @@
 
 You've seen it: five seconds of the loudest shots, the word "trailer," and then the trailer. It's for people scrolling with the sound off. Online you can skip after a few seconds, so the first few have to do the whole job.
 
-It's a trailer for a trailer. Some of them now have a teaser of their own.
+It's a trailer for a trailer. The habit took hold in 2016, when the *Jason Bourne* trailer opened with a five-second version of itself: a jacket off, a punch, a sad look, the title.[^trl-slash]
 
 ### Has a trailer ever become a movie?
 

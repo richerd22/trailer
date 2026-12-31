@@ -1,45 +1,9 @@
 [
  {
-  "term": "Trailer",
-  "definition": "A short film that advertises another one. Named for running after the feature.",
-  "section": "after",
-  "source_url": "http://www.todayifoundout.com/index.php/2011/08/why-short-movie-advertisement-clips-are-called-trailers/"
- },
- {
-  "term": "Teaser",
-  "definition": "A shorter, earlier trailer that gives almost nothing away.",
-  "section": "shape",
-  "source_url": "https://en.wikipedia.org/wiki/Teaser_trailer"
- },
- {
-  "term": "Trailer house",
-  "definition": "A company that makes trailers for studios.",
-  "section": "house",
-  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
- },
- {
-  "term": "The finish",
-  "definition": "The job of making the final version, won against other houses.",
-  "section": "house",
-  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
- },
- {
-  "term": "Green band",
-  "definition": "A trailer approved to run with a rated feature. Also the card in front of it.",
-  "section": "band",
-  "source_url": "https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system"
- },
- {
-  "term": "Red band",
-  "definition": "A trailer with material the green one can't show.",
-  "section": "band",
-  "source_url": "https://jacksonmurphy.design/article/how-the-movie-rating-screen-was-designed"
- },
- {
-  "term": "Yellow band",
-  "definition": "An old card for some internet trailers.",
-  "section": "band",
-  "source_url": "https://jhmovie.fandom.com/wiki/Motion_Picture_Association_film_rating_system"
+  "term": "Attached",
+  "definition": "Of a trailer: agreed to play with a particular film.",
+  "section": "chosen",
+  "source_url": "https://marketplace.org/2022/10/21/how-are-movie-trailers-selected"
  },
  {
   "term": "Braam",
@@ -54,58 +18,10 @@
   "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
  },
  {
-  "term": "Montage",
-  "definition": "The fast run of shots near the end.",
-  "section": "shape",
-  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
- },
- {
-  "term": "Trailerized",
-  "definition": "Of a song: slowed, stripped and made ominous for a trailer.",
-  "section": "music",
-  "source_url": "https://clearmusic.nl/powerful-trailer-music-cover-song-licensing-101/"
- },
- {
-  "term": "Library music",
-  "definition": "Music written in advance and licensed for use.",
-  "section": "music",
-  "source_url": "https://en.wikipedia.org/wiki/Trailer_music"
- },
- {
   "term": "Coming attractions",
   "definition": "An old name for trailers.",
   "section": "after",
   "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
- },
- {
-  "term": "Prevue",
-  "definition": "A trade spelling of preview, used on early trailers.",
-  "section": "after",
-  "source_url": "https://supreme.justia.com/cases/federal/us/349/322/"
- },
- {
-  "term": "National Screen Service",
-  "definition": "The company that made and shipped most American trailers for about 40 years.",
-  "section": "service",
-  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
- },
- {
-  "term": "Attached",
-  "definition": "Of a trailer: agreed to play with a particular film.",
-  "section": "chosen",
-  "source_url": "https://marketplace.org/2022/10/21/how-are-movie-trailers-selected"
- },
- {
-  "term": "Platinum spot",
-  "definition": "A premium ad just before the last trailers.",
-  "section": "wait",
-  "source_url": "https://www.hollywoodreporter.com/movies/movie-news/commercials-amc-movie-theaters-1236295446"
- },
- {
-  "term": "Recut",
-  "definition": "A trailer remade by someone else, often to change the kind of film it seems to be.",
-  "section": "fake",
-  "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
  },
  {
   "term": "Concept trailer",
@@ -114,22 +30,10 @@
   "source_url": "https://www.yahoo.com/news/articles/youtube-terminates-popular-channels-created-201337185.html"
  },
  {
-  "term": "Voice of God",
-  "definition": "A deep, unseen narrator.",
-  "section": "voice",
-  "source_url": "https://en.wikipedia.org/wiki/Don_LaFontaine"
- },
- {
-  "term": "Tell-all",
-  "definition": "A trailer that covers the whole story.",
-  "section": "spoil",
-  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
- },
- {
-  "term": "TV spot",
-  "definition": "A trailer cut to 30 seconds or less for television.",
-  "section": "jaws",
-  "source_url": "https://abcnews.go.com/Entertainment/ways-jaws-changed-movies-forever/story?id=31366659"
+  "term": "Dailies",
+  "definition": "The raw footage from each day's filming, which trailers are cut from.",
+  "section": "night",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
  },
  {
   "term": "Golden Fleece",
@@ -138,9 +42,147 @@
   "source_url": "https://en.wikipedia.org/wiki/Golden_Trailer_Awards"
  },
  {
+  "term": "Green band",
+  "definition": "A trailer approved to run with a rated feature. Also the card in front of it.",
+  "section": "band",
+  "source_url": "https://en.wikipedia.org/wiki/Motion_Picture_Association_film_rating_system"
+ },
+ {
+  "term": "Library music",
+  "definition": "Music written in advance and licensed for use.",
+  "section": "music",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_music"
+ },
+ {
+  "term": "Micro teaser",
+  "definition": "A few seconds of the best shots at the start of a trailer, to stop you skipping it.",
+  "section": "odd",
+  "source_url": "https://entertainment.slashdot.org/story/16/04/22/187202/why-movie-trailers-now-begin-with-five-second-ads-for-themselves"
+ },
+ {
+  "term": "Montage",
+  "definition": "The fast run of shots near the end.",
+  "section": "shape",
+  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
+ },
+ {
+  "term": "National Screen Service",
+  "definition": "The company that made and shipped most American trailers for about 40 years.",
+  "section": "service",
+  "source_url": "https://www.washingtonpost.com/archive/lifestyle/1979/06/10/coming-attractions-the-trailer-game/d38ecae9-a6f5-4ebb-8fa1-845bd349f922/"
+ },
+ {
+  "term": "Nitrate",
+  "definition": "The old film stock. It burns, and it rots.",
+  "section": "vault",
+  "source_url": "https://en.wikipedia.org/wiki/Film_preservation"
+ },
+ {
+  "term": "Overlay",
+  "definition": "New instruments added on top of an old recording.",
+  "section": "music",
+  "source_url": "https://www.tunefind.com/blog/2023/01/the-musical-magic-of-trailerization-part-one/"
+ },
+ {
+  "term": "Platinum spot",
+  "definition": "A premium ad just before the last trailers.",
+  "section": "wait",
+  "source_url": "https://www.hollywoodreporter.com/movies/movie-news/commercials-amc-movie-theaters-1236295446"
+ },
+ {
+  "term": "Prevue",
+  "definition": "A trade spelling of preview, used on early trailers.",
+  "section": "after",
+  "source_url": "https://supreme.justia.com/cases/federal/us/349/322/"
+ },
+ {
+  "term": "Recut",
+  "definition": "A trailer remade by someone else, often to change the kind of film it seems to be.",
+  "section": "fake",
+  "source_url": "https://en.wikipedia.org/wiki/Re-cut_trailer"
+ },
+ {
+  "term": "Red band",
+  "definition": "A trailer with material the green one can't show.",
+  "section": "band",
+  "source_url": "https://jacksonmurphy.design/article/how-the-movie-rating-screen-was-designed"
+ },
+ {
+  "term": "Runner",
+  "definition": "The most junior job at a trailer house. Once, the person who drove the tapes around.",
+  "section": "night",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
+ },
+ {
+  "term": "Special shoot",
+  "definition": "Footage filmed only for the trailer.",
+  "section": "liar",
+  "source_url": "https://en.wikipedia.org/wiki/Trailer_(promotion)"
+ },
+ {
+  "term": "TV spot",
+  "definition": "A trailer cut to 30 seconds or less for television.",
+  "section": "jaws",
+  "source_url": "https://abcnews.go.com/Entertainment/ways-jaws-changed-movies-forever/story?id=31366659"
+ },
+ {
   "term": "Target render",
   "definition": "Game footage made in advance to show what the makers are aiming for.",
   "section": "games",
   "source_url": "https://blog.dynasage.com/2026/04/state-of-decay-3-trailer-was-basically.html"
+ },
+ {
+  "term": "Teaser",
+  "definition": "A shorter, earlier trailer that gives almost nothing away.",
+  "section": "shape",
+  "source_url": "https://en.wikipedia.org/wiki/Teaser_trailer"
+ },
+ {
+  "term": "Tell-all",
+  "definition": "A trailer that covers the whole story.",
+  "section": "spoil",
+  "source_url": "https://en.wikiversity.org/wiki/Movie_trailers"
+ },
+ {
+  "term": "The finish",
+  "definition": "The job of making the final version, won against other houses.",
+  "section": "house",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
+ },
+ {
+  "term": "Trailer",
+  "definition": "A short film that advertises another one. Named for running after the feature.",
+  "section": "after",
+  "source_url": "http://www.todayifoundout.com/index.php/2011/08/why-short-movie-advertisement-clips-are-called-trailers/"
+ },
+ {
+  "term": "Trailer house",
+  "definition": "A company that makes trailers for studios.",
+  "section": "house",
+  "source_url": "https://www.theringer.com/2018/07/23/movies/movie-trailer-editors-marvel-pixar-how-made"
+ },
+ {
+  "term": "Trailerized",
+  "definition": "Of a song: slowed, stripped and made ominous for a trailer.",
+  "section": "music",
+  "source_url": "https://clearmusic.nl/powerful-trailer-music-cover-song-licensing-101/"
+ },
+ {
+  "term": "Trajan",
+  "definition": "The Roman capitals on two decades of film titles.",
+  "section": "letters",
+  "source_url": "https://posterwire.com/one-font-to-rule-them-all/"
+ },
+ {
+  "term": "Voice of God",
+  "definition": "A deep, unseen narrator.",
+  "section": "voice",
+  "source_url": "https://en.wikipedia.org/wiki/Don_LaFontaine"
+ },
+ {
+  "term": "Yellow band",
+  "definition": "An old card for some internet trailers.",
+  "section": "band",
+  "source_url": "https://jhmovie.fandom.com/wiki/Motion_Picture_Association_film_rating_system"
  }
 ]

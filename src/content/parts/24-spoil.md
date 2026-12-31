@@ -6,6 +6,12 @@
 
 Some do. In the 1980s and 1990s the whole story, third act and all, was [normal practice](/shape/#did-they-always-tell-you-the-whole-plot).[^trl-wver] The reasoning was simple: people like to know what they're buying. It's the same reason you ask what's in a pie.
 
+### Why do they show so much?
+
+Because people ask them to. Studios try trailers out on hundreds of viewers, and the notes that come back ask for more: more story, more scares, more of what's going on.[^trl-ringer]
+
+So the person who hates spoilers and the person who caused them have both been sitting in the same test screening. The editors told *The Ringer* that they mostly ignore the complaints.
+
 ### Do spoilers hurt a movie at the box office?
 
 Researchers disagree.

@@ -21,13 +21,14 @@
   "title": "One company made nearly all of them",
   "short": "For about 40 years, if you saw a trailer in an American theater, the National Screen Service had probably made it, shipped it, or both. Its exclusive deals with the studios went all the way to the Supreme Court.",
   "url": "https://trailer.cold.fyi/service/",
-  "words": 350,
+  "words": 427,
   "sources": [
    2,
    4,
    7,
    8,
-   9
+   9,
+   10
   ]
  },
  {
@@ -36,16 +37,28 @@
   "title": "The director will see you now",
   "short": "From the 1940s, a few directors took their own trailers away from the experts and did something strange with them. One had almost nothing in it but a voice. One was a tour of a house. One was cut so fast that it still looks new.",
   "url": "https://trailer.cold.fyi/auteurs/",
-  "words": 304,
+  "words": 360,
   "sources": [
    2,
-   10,
+   3,
    11,
-   12
+   12,
+   13
   ]
  },
  {
   "n": 4,
+  "slug": "small",
+  "title": "Four people and a cutting room",
+  "short": "In the 1960s a handful of people left the studios and started cutting trailers in small rooms. Within 10 years the company that used to make nearly all of them had stopped.",
+  "url": "https://trailer.cold.fyi/small/",
+  "words": 532,
+  "sources": [
+   7
+  ]
+ },
+ {
+  "n": 5,
   "slug": "house",
   "title": "The people who cut them",
   "short": "The person who made the film almost never makes the trailer. Studios hire specialist companies called trailer houses, often several at once, and set them against one another.",
@@ -53,161 +66,152 @@
   "words": 385,
   "sources": [
    7,
-   11,
-   13,
+   12,
    14,
    15,
    16,
-   17
+   17,
+   18
   ]
  },
  {
-  "n": 5,
+  "n": 6,
+  "slug": "night",
+  "title": "Version 47",
+  "short": "Three or four companies race to cut the same trailer from footage that isn't finished. The winner then changes it 30 times, sometimes 100, often in the middle of the night.",
+  "url": "https://trailer.cold.fyi/night/",
+  "words": 567,
+  "sources": [
+   14
+  ]
+ },
+ {
+  "n": 7,
   "slug": "jaws",
   "title": "The one that came into your house",
   "short": "For three nights in June 1975, you couldn't watch American television without meeting a shark. The studio spent $700,000 on 30-second trailers, and after that no big film could afford to stay in the theater.",
   "url": "https://trailer.cold.fyi/jaws/",
   "words": 317,
   "sources": [
-   18,
    19,
    20,
-   21
+   21,
+   22
   ]
  },
  {
-  "n": 6,
+  "n": 8,
+  "slug": "bowl",
+  "title": "Eight million dollars, thirty seconds",
+  "short": "In 1996 a film blew up the White House in the middle of a football game, and every studio wanted to be in the next one. The price has gone up by more than half in the last nine years.",
+  "url": "https://trailer.cold.fyi/bowl/",
+  "words": 315,
+  "sources": [
+   23,
+   24,
+   25,
+   26,
+   27
+  ]
+ },
+ {
+  "n": 9,
   "slug": "dare",
   "title": "I dare you",
   "short": "Cheap films couldn't show you stars, so their trailers sold you your own nerves. The most famous line in the business was written to stop you fainting.",
   "url": "https://trailer.cold.fyi/dare/",
   "words": 301,
   "sources": [
-   22,
-   23
+   28,
+   29
   ]
  },
  {
-  "n": 7,
+  "n": 10,
+  "slug": "letters",
+  "title": "The letters",
+  "short": "One typeface was on so many movie titles that designers had a rule about it: if you can't decide, use that one. It was copied from a Roman column that's about 1,900 years old.",
+  "url": "https://trailer.cold.fyi/letters/",
+  "words": 406,
+  "sources": [
+   7,
+   30,
+   31,
+   32,
+   33
+  ]
+ },
+ {
+  "n": 11,
   "slug": "shape",
   "title": "The shape of two minutes",
   "short": "Most trailers are the same three-act story, told in about two minutes: here's a world, here's what goes wrong, here's everything at once. Then the title, and then one more thing.",
   "url": "https://trailer.cold.fyi/shape/",
   "words": 328,
   "sources": [
-   11,
-   24
+   12,
+   34
   ]
  },
  {
-  "n": 8,
+  "n": 12,
   "slug": "voice",
   "title": "In a world",
   "short": "For about 30 years, trailers were told to you by a man with a very deep voice. Quite often it was the same man. Then the voice went out of fashion, and almost nobody noticed it leave.",
   "url": "https://trailer.cold.fyi/voice/",
-  "words": 327,
+  "words": 417,
   "sources": [
-   25,
-   26,
-   27,
-   28
+   35,
+   36,
+   37,
+   38,
+   39,
+   40
   ]
  },
  {
-  "n": 9,
+  "n": 13,
   "slug": "braam",
   "title": "The noise",
   "short": "Around 2010, trailers started sounding like a very large ship arriving. The noise is called a braam. At least three people have a claim to it, and all of them are partly right.",
   "url": "https://trailer.cold.fyi/braam/",
   "words": 318,
   "sources": [
-   29,
-   30,
-   31,
-   32,
-   33,
-   34,
-   35,
-   36
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
   ]
  },
  {
-  "n": 10,
+  "n": 14,
   "slug": "music",
   "title": "Music from somewhere else",
   "short": "The music in a trailer usually isn't in the film, because when the trailer is made the film doesn't have any. So there's a small industry that writes nothing else. It also takes songs you know and slows them down until they're frightening.",
   "url": "https://trailer.cold.fyi/music/",
-  "words": 348,
+  "words": 517,
   "sources": [
-   37,
-   38,
-   39,
-   40,
-   41,
-   42
+   3,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54
   ]
  },
  {
-  "n": 11,
+  "n": 15,
   "slug": "band",
   "title": "The green card",
   "short": "Before almost every trailer in an American theater there's a colored card with some small print. Green means it has been approved to run with the film you came to see. Red means it hasn't been cleaned up.",
   "url": "https://trailer.cold.fyi/band/",
   "words": 295,
   "sources": [
-   43,
-   44,
-   45,
-   46
-  ]
- },
- {
-  "n": 12,
-  "slug": "length",
-  "title": "Two minutes and change",
-  "short": "Everybody says trailers have got too long. A researcher measured 6,926 of them, going back to 1930. They were longer in the 1960s.",
-  "url": "https://trailer.cold.fyi/length/",
-  "words": 266,
-  "sources": [
-   2,
-   47
-  ]
- },
- {
-  "n": 13,
-  "slug": "wait",
-  "title": "The movie starts at 7:25",
-  "short": "The time on your ticket is when the advertising starts. One big American chain now tells you to allow 25 to 30 minutes, and the studios are annoyed about it too.",
-  "url": "https://trailer.cold.fyi/wait/",
-  "words": 325,
-  "sources": [
-   48,
-   49,
-   50,
-   51,
-   52
-  ]
- },
- {
-  "n": 14,
-  "slug": "chosen",
-  "title": "Why you're seeing this one",
-  "short": "The trailers in front of your film weren't picked at random. Somebody matched them to the kind of person who'd buy a ticket for it, which means you.",
-  "url": "https://trailer.cold.fyi/chosen/",
-  "words": 197,
-  "sources": [
-   53
-  ]
- },
- {
-  "n": 15,
-  "slug": "menace",
-  "title": "Full price for a trailer",
-  "short": "In November 1998, thousands of people bought tickets to films they had no interest in, watched two minutes, and walked out. Then they went home and tried to download it.",
-  "url": "https://trailer.cold.fyi/menace/",
-  "words": 278,
-  "sources": [
-   54,
    55,
    56,
    57,
@@ -216,109 +220,213 @@
  },
  {
   "n": 16,
+  "slug": "length",
+  "title": "Two minutes and change",
+  "short": "Everybody says trailers have got too long. A researcher measured 6,926 of them, going back to 1930. They were longer in the 1960s.",
+  "url": "https://trailer.cold.fyi/length/",
+  "words": 266,
+  "sources": [
+   2,
+   59
+  ]
+ },
+ {
+  "n": 17,
+  "slug": "wait",
+  "title": "The movie starts at 7:25",
+  "short": "The time on your ticket is when the advertising starts. One big American chain now tells you to allow 25 to 30 minutes, and the studios are annoyed about it too.",
+  "url": "https://trailer.cold.fyi/wait/",
+  "words": 325,
+  "sources": [
+   60,
+   61,
+   62,
+   63,
+   64
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "chosen",
+  "title": "Why you're seeing this one",
+  "short": "The trailers in front of your film weren't picked at random. Somebody matched them to the kind of person who'd buy a ticket for it, which means you.",
+  "url": "https://trailer.cold.fyi/chosen/",
+  "words": 286,
+  "sources": [
+   65
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "wrong",
+  "title": "The wrong trailer",
+  "short": "Now and then a theater plays the wrong one. It's always horror, and it's always in front of small children.",
+  "url": "https://trailer.cold.fyi/wrong/",
+  "words": 429,
+  "sources": [
+   65,
+   66,
+   67,
+   68,
+   69
+  ]
+ },
+ {
+  "n": 20,
+  "slug": "menace",
+  "title": "Full price for a trailer",
+  "short": "In November 1998, thousands of people bought tickets to films they had no interest in, watched two minutes, and walked out. Then they went home and tried to download it.",
+  "url": "https://trailer.cold.fyi/menace/",
+  "words": 344,
+  "sources": [
+   3,
+   70,
+   71,
+   72,
+   73,
+   74
+  ]
+ },
+ {
+  "n": 21,
   "slug": "billion",
   "title": "A billion views",
   "short": "In March 2026, one trailer was watched 718.6 million times in 24 hours. It's a real number. It just doesn't mean 718.6 million people.",
   "url": "https://trailer.cold.fyi/billion/",
   "words": 372,
   "sources": [
-   59,
-   60,
-   61,
-   62,
-   63
+   75,
+   76,
+   77,
+   78,
+   79
   ]
  },
  {
-  "n": 17,
+  "n": 22,
   "slug": "liar",
   "title": "Is that in the movie?",
   "short": "Trailers show you things that aren't in the film all the time. Usually it's innocent. In 2022 a federal judge said that it could also be false advertising, over an actress, a rental and $3.99.",
   "url": "https://trailer.cold.fyi/liar/",
-  "words": 302,
+  "words": 402,
   "sources": [
-   64,
-   65,
-   66,
-   67
+   3,
+   80,
+   81,
+   82,
+   83
   ]
  },
  {
-  "n": 18,
+  "n": 23,
+  "slug": "law",
+  "title": "The case against the trailer",
+  "short": "Moviegoers have been taking trailers to court for years, and mostly losing. The interesting part is the question the judges keep having to answer: is this a film, or is it an ad for one?",
+  "url": "https://trailer.cold.fyi/law/",
+  "words": 451,
+  "sources": [
+   3,
+   84
+  ]
+ },
+ {
+  "n": 24,
   "slug": "spoil",
   "title": "They showed the ending",
   "short": "Everyone complains that trailers give too much away. Studios keep doing it, and there's some evidence that they have a point. There's also some evidence that they don't.",
   "url": "https://trailer.cold.fyi/spoil/",
-  "words": 277,
+  "words": 348,
   "sources": [
-   11,
-   68,
-   69,
-   70,
-   71
+   12,
+   14,
+   85,
+   86,
+   87,
+   88
   ]
  },
  {
-  "n": 19,
+  "n": 25,
   "slug": "fake",
   "title": "A trailer for a film that doesn't exist",
   "short": "In 2005 an editor turned a horror film into a family comedy without adding a shot. It's still the best lesson in editing you can get in 90 seconds. Twenty years later, computers were turning out trailers for films nobody had made.",
   "url": "https://trailer.cold.fyi/fake/",
   "words": 371,
   "sources": [
-   72,
-   73,
-   74,
-   75,
-   76
+   89,
+   90,
+   91,
+   92,
+   93
   ]
  },
  {
-  "n": 20,
+  "n": 26,
   "slug": "awards",
   "title": "The Golden Fleece",
   "short": "There's an awards show for trailers. It has 119 categories, and one of them is for making a bad film look good.",
   "url": "https://trailer.cold.fyi/awards/",
   "words": 270,
   "sources": [
-   77,
-   78,
-   79,
-   80,
-   81
+   94,
+   95,
+   96,
+   97,
+   98
   ]
  },
  {
-  "n": 21,
+  "n": 27,
   "slug": "games",
   "title": "Not just for movies",
   "short": "The first trailer ever shown was for a stage musical, so films never had a claim to it. Now everything gets one, and some of the most watched are for things you play.",
   "url": "https://trailer.cold.fyi/games/",
-  "words": 390,
+  "words": 518,
   "sources": [
-   82,
-   83,
-   84
+   99,
+   100,
+   101
   ]
  },
  {
-  "n": 22,
+  "n": 28,
   "slug": "careful",
   "title": "Watching them well",
   "short": "Some practical things: how to miss the trailers, how to sit through them with a small child, how to find an old one, and what to do if flashing pictures are a problem for you.",
   "url": "https://trailer.cold.fyi/careful/",
   "words": 309,
   "sources": [
-   49
+   61
   ]
  },
  {
-  "n": 23,
+  "n": 29,
+  "slug": "vault",
+  "title": "Sixty thousand of them",
+  "short": "Trailers were supposed to be sent back or destroyed. Thousands survived because somebody fished them out of a bin, and for some lost films a trailer is all there is left.",
+  "url": "https://trailer.cold.fyi/vault/",
+  "words": 481,
+  "sources": [
+   3,
+   7,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108
+  ]
+ },
+ {
+  "n": 30,
   "slug": "odd",
   "title": "The odd stuff",
   "short": "A trailer for the trailer, a film that only existed as a trailer, and the oldest joke in the business.",
   "url": "https://trailer.cold.fyi/odd/",
-  "words": 230,
-  "sources": []
+  "words": 249,
+  "sources": [
+   109
+  ]
  }
 ]

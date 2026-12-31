@@ -25,3 +25,9 @@ The poster company sued, settled in 1943, and sued again. The second case reache
 ### What was the number in the corner of old posters?
 
 National Screen's filing system. There's more about it, and about the cardboard that came with it, in [The Multiplex](https://multiplex.cold.fyi/lobby/).
+
+### How did it end for National Screen?
+
+It won, in the end, and it didn't help. In 1951 and again in 1955 judges ruled against its exclusive contracts. Then an appeals court reversed them, and said that a deal like that isn't automatically illegal.[^trl-court]
+
+By then most of the contracts had run out, and the studios had signed new ones that left them free to go elsewhere.[^trl-court] A few years later [they did](/small/).

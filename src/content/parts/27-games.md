@@ -27,3 +27,13 @@ Some publishers make them. A book has no footage, so a book trailer has to inven
 ### Which came first, the trailer or the commercial?
 
 The trailer, by a long way. It had been going for nearly 30 years before the first legal television commercial went out, in 1941. The 60-second ad learned its trade from the thing at the end of the reel, and in the 1960s, with [Ferro and the others](/auteurs/#what-was-different-about-the-dr-strangelove-trailer), it taught some of it back.
+
+### What was the first video game trailer?
+
+There are two candidates, and both are from 1982. One is a 30-second television commercial for *Zaxxon*. The other is Atari's commercial for *Raiders of the Lost Ark*, which a historian of game trailers prefers.[^trl-kine]
+
+Nobody called them trailers. The word turns up in 1993, in the press kit for *Mortal Kombat*.[^trl-kine]
+
+### Has a regulator ever ruled on a game trailer?
+
+Britain's advertising authority looked at *No Man's Sky* in 2016, after players complained that the game wasn't the one they'd been shown. It found that the ads hadn't broken the rules.[^trl-kine] The game went on being improved for years, free of charge, and that did more for its name than any ruling.

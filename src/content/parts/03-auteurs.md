@@ -14,6 +14,10 @@ Alfred Hitchcock shows you around. For more than six minutes he strolls through 
 
 There isn't a frame of the actual film in it.[^trl-follows] He'd worked hard to keep the plot a secret, and the trailer is a man telling you that he's keeping a secret.
 
+### Who screams at the end of the *Psycho* trailer?
+
+Not Janet Leigh. She'd finished her part and gone when the trailer was filmed. The woman behind the shower curtain is another of the film's stars, Vera Miles, in a blonde wig. Hardly anyone noticed until people could stop the picture at home, years later.[^trl-wiki]
+
 ### How long was the longest one?
 
 Nobody keeps a proper record, but Cecil B. DeMille makes a strong case. For *The Ten Commandments* in 1956 he appeared in person and gave a lecture of about 10 minutes, with a painting and a statue of Moses for reference.[^trl-wver]
